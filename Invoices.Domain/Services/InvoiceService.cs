@@ -26,7 +26,7 @@ namespace Invoices.Domain.Services
                 Id = Convert.ToInt32(reader["IdFactura"]),
                 FechaEmisionFactura = Convert.ToDateTime(reader["Fecha"]),
                 IdCliente = Convert.ToInt32(reader["IdCliente"]),
-                NumeroFactura = reader["NumeroFactura"].ToString()!,
+                NumeroFactura = Convert.ToInt32(reader["NumeroFactura"]),
                 NumeroTotalArticulos = Convert.ToInt32(reader["NumeroTotalArticulos"]),
                 SubTotalFacturas = Convert.ToDecimal(reader["SubTotalFacturas"]),
                 TotalImpuestos = Convert.ToDecimal(reader["TotalImpuestos"]),
